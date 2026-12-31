@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "nebula",
+  "version": "0.1.0",
+  "name": "Nebula Client",
+  "environment": "client",
+  "entrypoints": { "client": ["demo.nebula.NebulaClient"] },
+  "depends": { "fabricloader": ">=0.18.1", "minecraft": "1.21.11", "java": ">=21", "fabric-api": "*" }
+}
